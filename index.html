@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Recolector Lunar: un videojuego 2D de exploración espacial, recolección de muestras y aventura.">
+  <meta name="theme-color" content="#070b1c">
+  <title>Recolector Lunar | Explora. Recolecta. Regresa.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Recolector Lunar, inicio">
+      <span class="brand-icon">✦</span><span>RECOLECTOR <b>LUNAR</b></span>
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a><a href="#juego">Jugar</a><a href="#acerca">El videojuego</a>
+      <a href="#galeria">Galería</a><a href="#equipo">Equipo</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="inicio">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> UNA AVENTURA EN LA LUNA</p>
+        <h1>Explora la Luna.<br><em>Recolecta sus secretos.</em></h1>
+        <p class="hero-lead">Prepárate para una misión espacial: recorre paisajes lunares, recoge muestras minerales y encuentra el camino de regreso a tu nave.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#juego">Jugar ahora <span>↗</span></a>
+          <a class="btn btn-ghost" href="#acerca">Conoce el proyecto</a>
+        </div>
+        <div class="hero-facts"><div><strong>2D</strong><span>Plataformas</span></div><div><strong>05</strong><span>Niveles</span></div><div><strong>∞</strong><span>Exploración</span></div></div>
+      </div>
+      <div class="hero-art">
+        <div class="planet planet-one"></div><div class="planet planet-two"></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <img src="assets/nivel-lunar-1.png" alt="Escenario lunar del videojuego Recolector Lunar" class="hero-screenshot">
+        <div class="floating-label">MISIÓN: RECOLECTAR MUESTRAS</div>
+      </div>
+      <a class="scroll-cue" href="#juego">DESCUBRE LA MISIÓN <span>↓</span></a>
+    </section>
+
+    <section class="play-section section" id="juego">
+      <div class="section-heading">
+        <p class="eyebrow">TU MISIÓN COMIENZA AQUÍ</p>
+        <h2>¿Listo para <em>jugar?</em></h2>
+        <p>Entra en la experiencia y acompaña al astronauta en su recorrido por la superficie lunar.</p>
+      </div>
+      <div class="play-layout">
+          <div class="game-frame-wrap">
+              <div class="frame-top"><span></span><span></span><span></span><small>RECOLECTOR LUNAR · DEMO WEB</small></div>
+
+              <div class="game-frame" id="game-frame">
+                  <iframe src="juego/index.html"
+                          title="Videojuego de prueba"
+                          allow="fullscreen"
+                          allowfullscreen>
+                  </iframe>
+              </div>
+
+          </div>
+        <aside class="play-info">
+          <div class="info-icon">⌁</div><h3>Juega desde tu navegador</h3>
+          <p>Este espacio está preparado para insertar la versión web del videojuego, sin necesidad de instalarlo.</p>
+          <a class="text-link" href="https://unadvirtualedu-my.sharepoint.com/:f:/g/personal/jcmolinach_unadvirtual_edu_co/IgA_6jBguhNlT6Ve-ShxdJIEAQqEro8yghzpC3s9dblrfMo?e=lUxgVT" target="_blank" rel="noopener">Consultar demo y archivos <span>↗</span></a>
+          <div class="download-card">
+            <div><span class="download-icon">↓</span><div><strong>Versión de escritorio</strong><small>Descarga para Windows</small></div></div>
+            <a class="btn btn-small btn-primary" href="downloads/recolector-lunar-windows.zip" download>Descargar</a>
+            <small class="download-note">Reemplaza este archivo por el ZIP final del juego.</small>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="about-section section" id="acerca">
+      <div class="section-heading left">
+        <p class="eyebrow">CONOCE EL VIDEOJUEGO</p><h2>Una misión con mucho <em>por descubrir.</em></h2>
+        <p>Recolector Lunar es un videojuego de plataformas en 2D que invita a explorar escenarios espaciales, superar desafíos y recolectar muestras minerales para completar la misión.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-number">01 / MECÁNICAS</span><div class="feature-symbol">⤒</div><h3>Muévete y explora</h3><p>Corre, salta y utiliza el propulsor para avanzar por el terreno lunar. Evita obstáculos y descubre los objetos que se encuentran en cada nivel.</p></article>
+        <article class="feature-card"><span class="feature-number">02 / OBJETIVO</span><div class="feature-symbol">◇</div><h3>Recolecta muestras</h3><p>Recoge muestras minerales y regresa a la nave. Busca también las cinco muestras especiales para desbloquear un traje adicional.</p></article>
+        <article class="feature-card"><span class="feature-number">03 / PROGRESIÓN</span><div class="feature-symbol">✧</div><h3>Completa la misión</h3><p>Avanza a través de cinco niveles, explora sus escenarios y consigue las recompensas que te esperan durante el recorrido.</p></article>
+      </div>
+      <div class="story-strip">
+        <div class="story-image"><img src="assets/historia.png" alt="Escena narrativa de la misión lunar"></div>
+        <div class="story-copy"><p class="eyebrow">LA NARRATIVA</p><h3>Una misión en territorio desconocido</h3><p>El jugador toma el control de un astronauta que debe recorrer la superficie lunar para recolectar muestras y completar su misión. Cada escenario propone un nuevo tramo de exploración y el reto de volver a la nave.</p></div>
+      </div>
+      <div class="audience-row"><span class="audience-icon">◎</span><div><strong>¿A quién está dirigido?</strong><p>Una experiencia para quienes disfrutan los videojuegos de plataformas, la exploración y las aventuras con temática espacial. Esta es una descripción orientativa del público al que puede interesarle el juego.</p></div></div>
+    </section>
+
+    <section class="gallery-section section" id="galeria">
+      <div class="section-heading">
+        <p class="eyebrow">UN VISTAZO A LA AVENTURA</p><h2>Explora nuestra <em>galería.</em></h2>
+        <p>Conoce algunos momentos, escenarios y pantallas de Recolector Lunar.</p>
+      </div>
+      <div class="gallery-shell">
+        <button class="gallery-arrow prev" aria-label="Imagen anterior">←</button>
+        <div class="gallery-viewport">
+          <div class="gallery-track">
+            <figure class="gallery-slide"><img src="assets/inicio.png" alt="Pantalla de inicio de Recolector Lunar"><figcaption><span>01</span> Pantalla de inicio</figcaption></figure>
+            <figure class="gallery-slide"><img src="assets/historia.png" alt="Presentación de la misión"><figcaption><span>02</span> Historia y misión</figcaption></figure>
+            <figure class="gallery-slide"><img src="assets/instrucciones.png" alt="Instrucciones para jugar"><figcaption><span>03</span> Instrucciones</figcaption></figure>
+            <figure class="gallery-slide"><img src="assets/trajes.png" alt="Selección de trajes del astronauta"><figcaption><span>04</span> Personaliza tu astronauta</figcaption></figure>
+            <figure class="gallery-slide"><img src="assets/nivel-lunar-1.png" alt="Escenario de exploración lunar"><figcaption><span>05</span> Exploración lunar</figcaption></figure>
+            <figure class="gallery-slide"><img src="assets/nivel-lunar-2.png" alt="Segundo escenario del videojuego"><figcaption><span>06</span> Recolección de muestras</figcaption></figure>
+            <figure class="gallery-slide"><img src="assets/victoria.png" alt="Pantalla de victoria"><figcaption><span>07</span> Misión cumplida</figcaption></figure>
+          </div>
+        </div>
+        <button class="gallery-arrow next" aria-label="Imagen siguiente">→</button>
+      </div>
+      <div class="gallery-controls"><div class="gallery-dots" aria-label="Seleccionar imagen"></div><span class="gallery-count">01 / 07</span></div>
+
+      <div class="video-block">
+        <div class="video-copy"><p class="eyebrow">MIRA EL GAMEPLAY</p><h3>Así se vive la experiencia.</h3><p>Descubre el recorrido, las mecánicas y los escenarios del videojuego en este video de presentación.</p></div>
+        <div class="video-frame"><iframe src="https://www.youtube.com/embed/KQpATvzid0A" title="Video de presentación de Recolector Lunar" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      </div>
+    </section>
+
+    <section class="team-section section" id="equipo">
+      <div class="section-heading">
+        <p class="eyebrow">QUIÉNES ESTÁN DETRÁS</p><h2>El equipo de <em>desarrollo.</em></h2>
+        <p>Este proyecto fue desarrollado como parte de la asignatura Diseño Interactivo.</p>
+      </div>
+      <div class="team-grid">
+        <article class="team-card"><div class="avatar">JM</div><h3>Juan Camilo Molina Chacón</h3><span>Equipo de desarrollo</span></article>
+        <article class="team-card"><div class="avatar">KC</div><h3>Kevin Estiward Carlosama Ochoa</h3><span>Equipo de desarrollo</span></article>
+        <article class="team-card"><div class="avatar">DP</div><h3>David Alfonso Puentes Jaimes</h3><span>Equipo de desarrollo</span></article>
+        <article class="team-card"><div class="avatar">AB</div><h3>Alexander Barrera Salinas</h3><span>Equipo de desarrollo</span></article>
+      </div>
+      <div class="project-credit"><span>PROYECTO ACADÉMICO</span><strong>Universidad Nacional Abierta y a Distancia · UNAD</strong><small>Escuela de Ciencias Básicas, Tecnología e Ingeniería · Diseño Interactivo</small></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#inicio"><span class="brand-icon">✦</span><span>RECOLECTOR <b>LUNAR</b></span></a><p>Una pequeña aventura para explorar un gran universo.</p><a href="#inicio" class="back-top">VOLVER ARRIBA ↑</a><small>© <span id="year"></span> Recolector Lunar · Proyecto académico</small></footer>
+</body>
+</html>
